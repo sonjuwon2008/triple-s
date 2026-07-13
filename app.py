@@ -6,11 +6,11 @@ st.set_page_config(page_title="스포츠 재활 AI 코치", page_icon="🩹")
 st.title("🩹 스포츠 재활 AI 코치")
 
 # 📌 1.여기에 배경으로 쓰고 싶은 인터넷 사진 주소(URL)를 넣으세요!
-BACKGROUND_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tR4zxIRjGfKcKeThfDZTZD2whm8euhWJxnCbRRZkLY7xlwAdoudgYGmR&s=10" 
+BACKGROUND_IMAGE = "https://t1.daumcdn.net/cfile/tistory/2557993C5923A3C50A" 
 
 # 📌 2. 유저와 AI 프로필 이미지 주소
-USER_IMAGE = "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MTlfMTY5/MDAxNDk3ODgzNTc4NDgy.-4gM4TqVvsQ3W6s75rd4nMj9XGk7gaLSYaBgrB-vUcgg.eOzscGfvzXeY0KDmcB-R6MDZgbsx28JqI7lWewMyJ70g.JPEG.hammaman/Tom-no6.jpg?type=w800"
-AI_IMAGE = "https://an2-img.amz.wtchn.net/image/v2/ABqt0usvAEXZ0V6PqlS2hw.webp?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMkZzWlRad1puUnpNWGgwZDJScVpYWXplR1V6SW4wLnBLNTV1MDM5QW1ZTDJ3ZXNTXzlNMEdVYlBkRFJLLWhMQTRnemZmMlI3QU0="
+USER_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrS_Ku4JhnrrKhFd_Nj1i0gf52gK7F9V9-yvTuZ60HxFdKrsudZ6HILkL&s=10"
+AI_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tR4zxIRjGfKcKeThfDZTZD2whm8euhWJxnCbRRZkLY7xlwAdoudgYGmR&s=10"
 
 # --- 🎨 배경 사진 및 디자인 설정 (CSS) ---
 st.markdown(

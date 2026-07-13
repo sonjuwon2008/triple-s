@@ -5,18 +5,18 @@ from google.genai.errors import APIError
 st.set_page_config(page_title="스포츠 재활 AI 코치", page_icon="🩹")
 st.title("🩹 스포츠 재활 AI 코치")
 
-# 📌 1.여기에 배경으로 쓰고 싶은 인터넷 사진 주소(URL)를 넣으세요!
+# 📌 1. 배경 사진 주소
 BACKGROUND_IMAGE = "https://t1.daumcdn.net/cfile/tistory/2557993C5923A3C50A" 
 
 # 📌 2. 유저와 AI 프로필 이미지 주소
 USER_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrS_Ku4JhnrrKhFd_Nj1i0gf52gK7F9V9-yvTuZ60HxFdKrsudZ6HILkL&s=10"
 AI_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tR4zxIRjGfKcKeThfDZTZD2whm8euhWJxnCbRRZkLY7xlwAdoudgYGmR&s=10"
 
-# --- 🎨 배경 사진 및 디자인 설정 (CSS) ---
+# --- 🎨 배경 사진 및 글자 디자인 설정 (CSS) ---
 st.markdown(
     f"""
     <style>
-    /* 전체 화면에 배경 사진 넣고 고정하기 */
+    /* 전체 화면 배경 설정 */
     .stApp {{
         background-image: url("{BACKGROUND_IMAGE}");
         background-size: cover;
@@ -25,25 +25,33 @@ st.markdown(
         background-attachment: fixed;
     }}
     
-    /* 글씨가 배경에 묻혀서 안 보이지 않도록 채팅창 배경을 반투명하게 만들기 */
+    /* 1. 채팅창 내부의 모든 일반 텍스트를 하얗고 굵게 변경 */
+    .stChatMessage p, .stChatMessage li, .stChatMessage span {{
+        color: #ffffff !important;
+        font-weight: 700 !important; /* 글씨 굵게 */
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9); /* 글씨 뒤 검은 그림자 효과 강화 */
+    }}
+
+    /* 2. 질문/답변 박스 자체를 약간 반투명하고 어둡게 만들어 글씨가 돋보이게 처리 */
     .stChatMessage {{
-        background-color: rgba(255, 255, 255, 0.85) !not;
+        background-color: rgba(0, 0, 0, 0.4) !important; /* 반투명 검은색 배경 */
+        border: 1px solid rgba(255, 255, 255, 0.2);
         border-radius: 10px;
-        padding: 10px;
+        padding: 12px;
         margin-bottom: 10px;
     }}
     
-    /* 제목 글씨가 잘 보이도록 배경에 그림자 넣기 */
+    /* 메인 제목 스타일 */
     h1 {{
         color: white !important;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
     }}
     </style>
     """,
     unsafe_allow_html=True
 )
 
-# --- 이하 작동 코드는 동일 ---
+# --- 🛠️ 작동 기능 코드 ---
 try:
     api_key = st.secrets["GEMINI_API_KEY"]
     client = genai.Client(api_key=api_key)
@@ -59,11 +67,13 @@ SYSTEM_PROMPT = """
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+# 기존 대화 보여주기
 for message in st.session_state.messages:
     avatar_img = USER_IMAGE if message["role"] == "user" else AI_IMAGE
     with st.chat_message(message["role"], avatar=avatar_img):
         st.markdown(message["content"])
 
+# 사용자 입력 처리
 if prompt := st.chat_input("증상이나 질문을 입력하세요"):
     with st.chat_message("user", avatar=USER_IMAGE):
         st.markdown(prompt)

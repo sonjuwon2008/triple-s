@@ -6,7 +6,7 @@ st.set_page_config(page_title="스포츠 재활 AI 코치", page_icon="🩹")
 st.title("🩹 스포츠 재활 AI 코치")
 
 # 📌 1. 배경 사진 주소
-BACKGROUND_IMAGE = "https://ibb.co/HDBRsy0f][img]https://i.ibb.co/zhQCYg1T/Screenshot-2026-07-13-1-33-12-PM.png" 
+BACKGROUND_IMAGE = "https://i.ytimg.com/vi/tK509MF3Z_E/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBsTD15TXy-qo0OziaTyvOt6HFcgg" 
 
 # 📌 2. 유저와 AI 프로필 이미지 주소
 USER_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrS_Ku4JhnrrKhFd_Nj1i0gf52gK7F9V9-yvTuZ60HxFdKrsudZ6HILkL&s=10"

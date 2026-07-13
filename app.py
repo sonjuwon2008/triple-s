@@ -6,7 +6,7 @@ st.set_page_config(page_title="스포츠 재활 AI 코치", page_icon="🩹")
 st.title("🩹 스포츠 재활 AI 코치")
 
 # 📌 1. 배경 사진 주소
-BACKGROUND_IMAGE = "https://chatgpt.com/backend-api/estuary/content?id=file_0000000040047209947e10635be203c5&ts=495532&p=fs&cid=1&sig=9f2ad63760c5f42b1702955efbbc9f09c98cbf0f76c95af09bdbcf2510d2c4bc&v=0" 
+BACKGROUND_IMAGE = "https://i.ibb.co/7tybfdtq/2557993C-C5923-A3-C50-A.jpg" 
 
 # 📌 2. 유저와 AI 프로필 이미지 주소
 USER_IMAGE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrS_Ku4JhnrrKhFd_Nj1i0gf52gK7F9V9-yvTuZ60HxFdKrsudZ6HILkL&s=10"
